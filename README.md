@@ -33,7 +33,7 @@ Gosto de criar aplicações **úteis, funcionais e bonitas**, unindo programaç�
 </td>
 <td width="40%" align="center" valign="middle">
 
-<img src="./src/edgerunners.gif" alt="Edgerunners" width="100%"/>
+<img src="./src/john.JPG" alt="Edgerunners" width="100%"/>
 
 </td>
 </tr>
