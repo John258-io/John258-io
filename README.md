@@ -24,6 +24,9 @@
 <tr>
 <td width="60%" valign="top">
 
+
+
+
 Olá! Sou o **João Alcino Vilanculos**, estudante de **Engenharia de Tecnologias e Sistemas de Informação** na **Universidade Joaquim Chissano**, em Moçambique.
 
 Neste momento estou a aprofundar o desenvolvimento web na formação **Junior Full Stack Development** da **Bytes4FUTURE**.
