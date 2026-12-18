@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260" role="img" aria-label="Vamos trabalhar juntos? Fala comigo">
+  <style>.t{font-family:'Inter','SF Pro Display','Segoe UI','Helvetica Neue',Arial,sans-serif}</style>
+  <rect x=".5" y=".5" width="1199" height="259" rx="28" fill="#141414" stroke="#262626"/>
+  <text x="64" y="112" class="t" font-size="54" letter-spacing="-2" fill="#FAFAFA"><tspan font-weight="600">Vamos trabalhar</tspan> <tspan font-weight="300" fill="#8A8A8A">juntos?</tspan></text>
+  <text x="66" y="164" class="t" font-size="18" fill="#8A8A8A">Tens uma ideia, um projecto ou uma vaga? Envia-me uma mensagem.</text>
+  <text x="66" y="200" class="t" font-size="18" font-weight="500" fill="#FAFAFA">j.alcino.dev@outlook.com</text>
+  <rect x="938" y="104" width="198" height="56" rx="28" fill="#FAFAFA"/>
+  <text x="1010" y="138.5" text-anchor="middle" class="t" font-size="17" font-weight="500" fill="#0A0A0A">Fala Comigo</text>
+  <circle cx="1104" cy="132" r="20" fill="#0A0A0A"/><path d="M1098.4 137.6 L1109.6 126.4 M1100.8 126.4 H1109.6 V135.2" fill="none" stroke="#FAFAFA" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>

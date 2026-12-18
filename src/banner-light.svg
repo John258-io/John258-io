@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-label="João Alcino — Full Stack Developer &amp; Designer">
+  <style>
+    .t{font-family:'Inter','SF Pro Display','Segoe UI','Helvetica Neue',Arial,sans-serif}
+    .dot{animation:p 2.4s ease-in-out infinite}
+    @keyframes p{0%,100%{opacity:1}50%{opacity:.3}}
+  </style>
+  <defs><clipPath id="c"><rect width="1200" height="420" rx="28"/></clipPath>
+  <pattern id="g" width="48" height="48" patternUnits="userSpaceOnUse"><path d="M48 0H0V48" fill="none" stroke="#E4E4E7" stroke-opacity=".55"/></pattern>
+  <radialGradient id="f" cx=".5" cy=".5" r=".6"><stop offset=".35" stop-color="#FFFFFF" stop-opacity="0"/><stop offset="1" stop-color="#FFFFFF"/></radialGradient></defs>
+  <g clip-path="url(#c)">
+    <rect width="1200" height="420" fill="#FFFFFF"/>
+    <rect width="1200" height="420" fill="url(#g)"/>
+    <rect width="1200" height="420" fill="url(#f)"/>
+  </g>
+  <rect x=".5" y=".5" width="1199" height="419" rx="28" fill="none" stroke="#E4E4E7"/>
+
+  <rect x="64" y="60" width="252" height="36" rx="18" fill="#F4F4F5" stroke="#E4E4E7"/>
+  <circle class="dot" cx="86" cy="78" r="5" fill="#22C55E"/>
+  <text x="102" y="83.5" class="t" font-size="15" font-weight="500" fill="#0A0A0A">Disponível para projectos</text>
+
+  <text x="60" y="200" class="t" font-size="88" font-weight="600" letter-spacing="-3" fill="#0A0A0A">João Alcino</text>
+  <text x="62" y="262" class="t" font-size="40" font-weight="300" letter-spacing="-1" fill="#71717A">Full Stack Developer <tspan fill="#0A0A0A" font-weight="500">&amp;</tspan> Designer</text>
+
+  <text x="64" y="344" class="t" font-size="17" fill="#71717A">Crio produtos digitais úteis, funcionais e bonitos.</text>
+  <text x="64" y="370" class="t" font-size="17" fill="#71717A">Maputo, Moçambique</text>
+
+  <rect x="836" y="326" width="146" height="48" rx="24" fill="#F4F4F5" stroke="#E4E4E7"/>
+  <text x="909" y="356" text-anchor="middle" class="t" font-size="16" font-weight="500" fill="#0A0A0A">Ver Projectos</text>
+  <rect x="994" y="326" width="142" height="48" rx="24" fill="#0A0A0A"/>
+  <text x="1065" y="356" text-anchor="middle" class="t" font-size="16" font-weight="500" fill="#FAFAFA">Fala Comigo</text>
+
+  <circle cx="1100" cy="96" r="36" fill="#0A0A0A"/><path d="M1089.92 106.08 L1110.08 85.92 M1094.24 85.92 H1110.08 V101.76" fill="none" stroke="#FAFAFA" stroke-width="4.0" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
