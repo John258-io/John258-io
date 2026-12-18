@@ -30,14 +30,14 @@
 <tr>
 <td width="62%" valign="top">
 
-### Olá, sou o João 👋
+### Olá, sou o João 
 
 Sou **Full Stack Developer** com raízes em **design e comunicação visual**. Gosto de transformar ideias em produtos digitais **úteis, funcionais e bonitos**, desde o protótipo no Figma até ao código em produção.
 
-- 🎓 Estudante de **Engenharia de Tecnologias e Sistemas de Informação** na **Universidade Joaquim Chissano**
-- 💻 Em formação **Junior Full Stack Development** na **Bytes4FUTURE**
-- 🎨 Desenho interfaces antes de as programar, para que o resultado final seja coerente
-- 📍 Baseado em **Maputo, Moçambique**, aberto a projectos e oportunidades
+-  Estudante de **Engenharia de Tecnologias e Sistemas de Informação** na **Universidade Joaquim Chissano**
+-  Em formação **Junior Full Stack Development** na **Bytes4FUTURE**
+-  Desenho interfaces antes de as programar, para que o resultado final seja coerente
+-  Baseado em **Maputo, Moçambique**, aberto a projectos e oportunidades
 
 </td>
 <td width="38%" align="center" valign="middle">
