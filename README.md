@@ -131,6 +131,8 @@ Sou **Full Stack Developer** com raízes em **design e comunicação visual**. G
 <td>
 <img src="https://img.shields.io/badge/Git-0A0A0A?style=flat-square&logo=git&logoColor=FFFFFF" alt="Git"/>
 <img src="https://img.shields.io/badge/GitHub-0A0A0A?style=flat-square&logo=github&logoColor=FFFFFF" alt="GitHub"/>
+<img src="https://img.shields.io/badge/Vercel-0A0A0A?style=flat-square&logo=vercel&logoColor=FFFFFF" alt="Vercel"/>
+  <img src="https://img.shields.io/badge/Render-0A0A0A?style=flat-square&logo=render&logoColor=FFFFFF" alt="Render"/>
 </td>
 </tr>
 </table>
