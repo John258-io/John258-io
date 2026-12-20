@@ -103,14 +103,14 @@ Sou **Full Stack Developer** com raízes em **design e comunicação visual**. G
 <td>
 <img src="https://img.shields.io/badge/HTML5-0A0A0A?style=flat-square&logo=html5&logoColor=FFFFFF" alt="HTML5"/>
 <img src="https://img.shields.io/badge/CSS3-0A0A0A?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3"/>
-<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript"/>
-  <img src="https://shields.io" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript"/> 
+<img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript"/>
 
 </td>
 </tr>
 <tr>
 <td><b>Back-end</b></td>
-<td>
+<td>iu
 <img src="https://img.shields.io/badge/Node.js-0A0A0A?style=flat-square&logo=nodedotjs&logoColor=FFFFFF" alt="Node.js"/>
 <img src="https://img.shields.io/badge/Java-0A0A0A?style=flat-square&logo=openjdk&logoColor=FFFFFF" alt="Java"/>
 <img src="https://img.shields.io/badge/Spring_Boot-0A0A0A?style=flat-square&logo=springboot&logoColor=FFFFFF" alt="Spring Boot"/>
