@@ -105,6 +105,8 @@ Sou **Full Stack Developer** com raízes em **design e comunicação visual**. G
 <img src="https://img.shields.io/badge/CSS3-0A0A0A?style=flat-square&logo=css3&logoColor=FFFFFF" alt="CSS3"/>
 <img src="https://img.shields.io/badge/JavaScript-0A0A0A?style=flat-square&logo=javascript&logoColor=FFFFFF" alt="JavaScript"/> 
 <img src="https://img.shields.io/badge/TypeScript-0A0A0A?style=flat-square&logo=typescript&logoColor=FFFFFF" alt="TypeScript"/>
+<img src="https://img.shields.io/badge/React-0A0A0A?style=flat-square&logo=react&logoColor=FFFFFF" alt="React"/>
+
 
 </td>
 </tr>
