@@ -195,10 +195,10 @@ Sou **Full Stack Developer** com raízes em **design e comunicação visual**. G
 
 <br/><br/>
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/John258-io/John258-io/output/github-contribution-grid-snake-dark.svg">
-  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/John258-io/John258-io/output/github-contribution-grid-snake.svg">
-  <img alt="Contribuições no GitHub" src="https://raw.githubusercontent.com/John258-io/John258-io/output/github-contribution-grid-snake-dark.svg" width="100%">
+<picture data-importer="pacman">
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/John258-io/John258-io/pacman-output/pacman-contribution-graph-dark.svg?game=pacman">
+  <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/John258-io/John258-io/pacman-output/pacman-contribution-graph.svg?game=pacman">
+  <img alt="pacman contribution graph" src="https://raw.githubusercontent.com/John258-io/John258-io/pacman-output/pacman-contribution-graph.svg?game=pacman">
 </picture>
 
 </div>
