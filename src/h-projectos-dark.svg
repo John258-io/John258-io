@@ -2,7 +2,7 @@
   <style>.t{font-family:'Inter','SF Pro Display','Segoe UI','Helvetica Neue',Arial,sans-serif}</style>
   <rect x="2" y="16" width="121" height="32" rx="16" fill="#1C1C1C" stroke="#262626"/>
   <circle cx="20" cy="32" r="4" fill="#FAFAFA"/>
-  <text x="32" y="37" class="t" font-size="14" font-weight="500" fill="#111111">Projectos</text>
-  <text x="0" y="116" class="t" font-size="58" letter-spacing="-2" fill="#FAFAFA"><tspan font-weight="600">Projectos</tspan> <tspan font-weight="300" fill="#8A8A8A">Recentes</tspan></text>
+  <text x="32" y="37" class="t" font-size="14" font-weight="500" fill="#FAFAFA">Projectos</text>
+  <text x="0" y="116" class="t" font-size="58" letter-spacing="-2" fill="#111111"><tspan font-weight="600">Projectos</tspan> <tspan font-weight="300" fill="#8A8A8A">Recentes</tspan></text>
   <circle cx="1160" cy="96" r="24" fill="none" stroke="#262626" stroke-width="1.5"/><path d="M1153.28 102.72 L1166.72 89.28 M1156.16 89.28 H1166.72 V99.84" fill="none" stroke="#FAFAFA" stroke-width="2.7" stroke-linecap="round" stroke-linejoin="round"/>
 </svg>
